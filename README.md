@@ -5,20 +5,21 @@
 
 ## Latest Prices
 
-**Fetched at:** 2026-12-02 07:45 UTC  
-**Site timestamp:** Last refreshed on Wednesday 2 December 09:45. Click  
+**Fetched at:** 2026-12-02 11:40 UTC  
+**Site timestamp:** Last refreshed on Wednesday 2 December 13:40. Click  
 
 | Asset | Price | Unit |
 |-------|------:|------|
-| US Dollar (USD) | **53.97** | EGP / USD |
-| 21K Gold | **5,679.00** | EGP / gram |
-| 24K Gold | **6,534.04** | EGP / gram |
-| Gold Pound | **45,588** | EGP |
+| US Dollar (USD) | **54.20** | EGP / USD |
+| 21K Gold | **5,733.22** | EGP / gram |
+| 24K Gold | **6,553.21** | EGP / gram |
+| Gold Pound | **45,885** | EGP |
 
 ## Price History
 
 | Fetched At | USD/EGP | 21K Gold | 24K Gold | Gold Pound |
 |------------|--------:|---------:|---------:|-----------:|
+| 2026-12-02 11:40 UTC | 54.20 | 5,733.22 | 6,553.21 | 45,885 |
 | 2026-12-02 07:45 UTC | 53.97 | 5,679.00 | 6,534.04 | 45,588 |
 | 2026-12-02 03:42 UTC | 54.39 | 5,693.41 | 6,506.75 | 45,596 |
 | 2026-12-01 03:40 UTC | 54.60 | 5,783.57 | 6,609.79 | 46,114 |
