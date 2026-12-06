@@ -5,8 +5,8 @@
 
 ## Latest Prices
 
-**Fetched at:** 2026-12-06 15:59 UTC  
-**Site timestamp:** Last refreshed on Sunday 6 December 17:59. Click  
+**Fetched at:** 2026-12-06 18:37 UTC  
+**Site timestamp:** Last refreshed on Sunday 6 December 20:37. Click  
 
 | Asset | Price | Unit |
 |-------|------:|------|
@@ -19,6 +19,7 @@
 
 | Fetched At | USD/EGP | 21K Gold | 24K Gold | Gold Pound |
 |------------|--------:|---------:|---------:|-----------:|
+| 2026-12-06 18:37 UTC | 53.95 | 5,843.80 | 6,717.81 | 46,802 |
 | 2026-12-06 15:59 UTC | 53.95 | 5,843.80 | 6,717.81 | 46,802 |
 | 2026-12-05 21:12 UTC | 54.10 | 5,843.80 | 6,716.59 | 46,802 |
 | 2026-12-05 18:42 UTC | 54.10 | 5,843.80 | 6,716.59 | 46,802 |
