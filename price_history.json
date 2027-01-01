@@ -16978,5 +16978,27 @@
       },
       "_page_timestamp": "Last refreshed on Thursday 31 December 22:27. Click"
     }
+  },
+  {
+    "fetched_at": "2027-01-01 15:26 UTC",
+    "prices": {
+      "US Dollar (USD)": {
+        "display": "53.71",
+        "value": 53.71
+      },
+      "21K Gold": {
+        "display": "5,554.57",
+        "value": 5554.57
+      },
+      "24K Gold": {
+        "display": "6,393.61",
+        "value": 6393.61
+      },
+      "Gold Pound": {
+        "display": "44,525",
+        "value": 44525.0
+      },
+      "_page_timestamp": "Last refreshed on Friday 1 January 17:26. Click"
+    }
   }
 ]
